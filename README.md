@@ -93,6 +93,7 @@ A curated list of developer tools, SDKs, dApps, infra, bridges, oracles, and res
 | [Rage Trade](https://www.rage.trade/)             | Cross-margin perps                                 | [Docs](https://docs.rage.trade/)   |
 | [Felix Protocol](https://felix.exchange/)         | Options infra                                      | X                                                                       |
 | [Thunderhead](https://www.thunderhead.xyz/)       | Derivatives infra                                  | X                                                                       |
+| [Perma](https://perma.trade/)                     | BTC leverage up to 100x with no liquidation price  | [Docs](https://perma.trade/docs)                                        |
 | [Okto Wallet](https://okto.tech/)                 | Gasless DeFi UX and intent-based trading infra     | [Docs](https://docs.okto.tech/docs)    |
 
 ### 📊 Analytics & Trading Tools
