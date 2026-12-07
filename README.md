@@ -94,6 +94,7 @@ A curated list of developer tools, SDKs, dApps, infra, bridges, oracles, and res
 | [Felix Protocol](https://felix.exchange/)         | Options infra                                      | X                                                                       |
 | [Thunderhead](https://www.thunderhead.xyz/)       | Derivatives infra                                  | X                                                                       |
 | [Okto Wallet](https://okto.tech/)                 | Gasless DeFi UX and intent-based trading infra     | [Docs](https://docs.okto.tech/docs)    |
+| [decay](https://pathdecay.org)                    | Weekly 3x volatility-decay USDC vaults settled from HyperCore 0x0807 stamps via HyperEVM | [Docs](https://pathdecay.org/#docs) · [GitHub](https://github.com/pathdecay/decay) |
 
 ### 📊 Analytics & Trading Tools
 
