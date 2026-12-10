@@ -59,6 +59,7 @@ A curated list of developer tools, SDKs, dApps, infra, bridges, oracles, and res
 * **Testnet RPC**: `https://rpc.hyperliquid-testnet.xyz/evm`
 * **Explorer**: [HypurrScan](https://hypurrscan.io/)
 * **Community Infra**: Stakely, [HypeRPC](https://rpc.hyperliquid.xyz), [Imperator.co](https://imperator.co/)
+* **Dedicated RPC**: [JENSEN HyperEVM RPC](https://jensen.meme/rpc) – Dedicated Chain 999 JSON-RPC endpoints (prepaid USDC, `eth_bigBlockGasPrice`, up to 5k `eth_getLogs`) and open-source [viem/Foundry starter](https://github.com/AgenticLabs-Ltd/hyperevm-rpc-starter)
 
 ---
 
