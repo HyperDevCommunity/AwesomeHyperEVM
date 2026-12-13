@@ -59,6 +59,7 @@ A curated list of developer tools, SDKs, dApps, infra, bridges, oracles, and res
 * **Testnet RPC**: `https://rpc.hyperliquid-testnet.xyz/evm`
 * **Explorer**: [HypurrScan](https://hypurrscan.io/)
 * **Community Infra**: Stakely, [HypeRPC](https://rpc.hyperliquid.xyz), [Imperator.co](https://imperator.co/)
+* **Holosol SuperRPC**: `https://holosol.xyz/evm/hyperevm` ([Docs](https://holosol.xyz/llms.txt)) - Zero-signup HyperEVM + 13-chain JSON-RPC with x402 v2 pay-per-call, Zero-SDK `/x402/claim` plain URLs, hosted MCP, and 500k-block `eth_getLogs`.
 
 ---
 
