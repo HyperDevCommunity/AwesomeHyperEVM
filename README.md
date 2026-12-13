@@ -59,6 +59,7 @@ A curated list of developer tools, SDKs, dApps, infra, bridges, oracles, and res
 * **Testnet RPC**: `https://rpc.hyperliquid-testnet.xyz/evm`
 * **Explorer**: [HypurrScan](https://hypurrscan.io/)
 * **Community Infra**: Stakely, [HypeRPC](https://rpc.hyperliquid.xyz), [Imperator.co](https://imperator.co/)
+* **Pay-Per-Call RPC**: [Holosol](https://holosol.xyz/) (`https://holosol.xyz/evm/hyperevm`, x402 v2 pay-per-call and Zero-SDK session URLs, up to 500k-block `eth_getLogs`, no API keys)
 
 ---
 
